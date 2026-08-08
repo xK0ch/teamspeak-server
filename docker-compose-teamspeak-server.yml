@@ -1,7 +1,7 @@
 services:
-  teamspeak6:
+  teamspeak:
     image: teamspeaksystems/teamspeak6-server:latest
-    container_name: teamspeak6-server
+    container_name: teamspeak-server
     restart: unless-stopped
     ports:
       - "9987:9987/udp"
@@ -9,4 +9,4 @@ services:
     environment:
       - TSSERVER_LICENSE_ACCEPTED=accept
     volumes:
-      - /home/${HOST_USER}/teamspeak6:/var/tsserver
+      - /home/${HOST_USER}/teamspeak:/var/tsserver

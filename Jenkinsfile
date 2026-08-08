@@ -12,14 +12,14 @@ pipeline {
   }
 
   environment {
-    HOST_USER = credentials('TEAMSPEAK6_HOST_USER')
+    HOST_USER = credentials('TEAMSPEAK_HOST_USER')
   }
 
   stages {
     stage('Deploy') {
       steps {
-        sh 'docker compose -f docker-compose-teamspeak6-server.yml pull'
-        sh 'docker compose -f docker-compose-teamspeak6-server.yml up -d --force-recreate'
+        sh 'docker compose -f docker-compose-teamspeak-server.yml pull'
+        sh 'docker compose -f docker-compose-teamspeak-server.yml up -d --force-recreate'
       }
     }
   }
