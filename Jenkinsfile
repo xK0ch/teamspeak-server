@@ -13,6 +13,7 @@ pipeline {
 
   environment {
     HOST_USER = credentials('TEAMSPEAK_HOST_USER')
+    TS_QUERY_ADMIN_PASSWORD = credentials('TEAMSPEAK_QUERY_ADMIN_PASSWORD')
   }
 
   stages {
