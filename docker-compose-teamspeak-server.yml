@@ -10,3 +10,10 @@ services:
       - TSSERVER_LICENSE_ACCEPTED=accept
     volumes:
       - /home/${HOST_USER}/teamspeak:/var/tsserver
+    networks:
+      - status-net
+
+networks:
+  status-net:
+    name: status-net
+    external: true
